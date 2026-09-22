@@ -1,0 +1,12 @@
+Source: q4os-opera
+Section: none
+Priority: optional
+Maintainer: Q4OS Team <q4osteam@q4os.org>
+Build-Depends: debhelper (>= 9~), q4os-devpack-base, rsync
+Standards-Version: 3.8.4
+
+Package: q4os-opera
+Architecture: all
+Depends: libc6, q4os-desktop (>= 3.0), libgtk-3-bin, opera-stable
+Provides: q4os-opera
+Description: q4os-opera for Q4OS

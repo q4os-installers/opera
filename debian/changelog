@@ -1,0 +1,5 @@
+q4os-opera (3.2-a1) UNRELEASED; urgency=medium
+
+  * Build with debhelper instead of checkinstall; package contents unchanged.
+
+ -- Q4OS Team <q4osteam@q4os.org>  Mon, 21 Sep 2026 22:29:57 +0200

@@ -1,0 +1,23 @@
+#***q4os*setup*config*header*do*not*delete*it***#
+
+TEMPLATES_DIR="qinstaller_templates"
+
+PK_NAME="q4os-opera"
+APPNAME_DESC="Opera browser"
+
+#-.deb entries
+APPLNK_ENTRY="0"
+DESKTOP_ENTRY="1"
+MENU_ENTRY="1"
+KEYRING_ENTRY="1"
+REG_ENTRY="1"
+UNINSTALL_ENTRY="1"
+APP_ICON="opera"
+APP_LINK="opera"
+UNINST_ADPCKS="opera-stable"
+
+#-.qsi entries
+PK_VERS="3.2-a1"
+Q4VER_MIN="3.0"
+QS_ARCHES="all"
+TMP_REPO="deb [signed-by=/usr/share/keyrings/q4a-opera.gpg trusted=yes] http://deb.opera.com/opera-stable/ stable non-free"
