@@ -1,12 +1,19 @@
 # Opera browser installer for Q4OS
 
-prerequisities to build the installer:
-- first read https://www.q4os.org/dqa009.html
-- install q4os development pack
- - download development pack setup from the software downloads section of the q4os website
- - double-click downloaded file from file manager to launch setup
- - follow installer instructions to install development pack
+Installs the Opera browser on Q4OS from the package repository of Opera. Opera itself is not a part of this project.
 
-building installer:
-- cd into the project directory and run:
- $ sh /program_files/q4os-devpack/bin/create_q4app_setup.sh installer.cfg
+## Building
+
+On Q4OS, in this folder:
+
+```
+sudo apt install build-essential
+sudo apt build-dep ./
+dpkg-buildpackage -b -uc -us
+```
+
+The build creates the Debian package and a `.qsi` file, the installer that Q4OS users start with a double click, in the parent folder. `debian/qinstaller*` holds the settings of the installer, see the [developer manual](https://www.q4os.org/dqa009.html).
+
+## License
+
+GNU GPL version 3 with additional terms, see [NOTICE](NOTICE) and [LICENSE](LICENSE).
